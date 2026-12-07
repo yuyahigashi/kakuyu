@@ -57,6 +57,7 @@ const structuredDataJSON = JSON.stringify(structuredData).replaceAll('<', '\\u00
       <div class="utility"><span>{isJapanese ? '日本から届ける独立系メディア' : 'Independent review from Japan'}</span><div><a href="#newsletter">{isJapanese ? 'ニュースレター' : 'Newsletter'}</a><a href={alternateHref ?? (isJapanese ? '/' : '/ja/')} lang={isJapanese ? 'en' : 'ja'}>{isJapanese ? 'English' : '日本語'}</a></div></div>
       <a class="masthead" href={isJapanese ? '/ja/' : '/'}>KAKUYU</a>
       <nav aria-label={isJapanese ? '主要ナビゲーション' : 'Primary navigation'}>
+        <a href="/bizen/">Bizen</a>
         <a href={isJapanese ? '/ja/#stories' : '/#stories'}>{isJapanese ? '記事' : 'Stories'}</a><a href={isJapanese ? '/ja/section/japan/' : '/section/japan/'}>{isJapanese ? '日本' : 'Japan'}</a><a href={isJapanese ? '/ja/section/world/' : '/section/world/'}>{isJapanese ? '世界' : 'World'}</a><a href={isJapanese ? '/ja/section/arts/' : '/section/arts/'}>{isJapanese ? '芸術' : 'Arts'}</a><a href={isJapanese ? '/ja/section/notebook/' : '/section/notebook/'}>{isJapanese ? 'ノート' : 'Notebook'}</a><a href={isJapanese ? '/ja/#themes' : '/#themes'}>{isJapanese ? 'テーマ' : 'Themes'}</a>
       </nav>
     </header>

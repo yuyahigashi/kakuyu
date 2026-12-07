@@ -1,0 +1,9 @@
+---
+interface Props { name: string; alt: string; eager?: boolean; sizes?: string; }
+const { name, alt, eager=false, sizes='(max-width: 700px) 100vw, 60vw' } = Astro.props;
+const srcset=(format:string)=>[640,1280,1920].map(w=>`/images/bizen/${name}-${w}.${format} ${w}w`).join(', ');
+---
+<picture>
+ <source type="image/avif" srcset={srcset('avif')} sizes={sizes}/>
+ <img src={`/images/bizen/${name}-1280.webp`} srcset={srcset('webp')} sizes={sizes} alt={alt} loading={eager?'eager':'lazy'} fetchpriority={eager?'high':'auto'} decoding="async" width="1280" height="854" />
+</picture>
